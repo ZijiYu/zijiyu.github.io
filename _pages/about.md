@@ -7,11 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am pursuing a **B.S. in Information Systems with a double major in Economics at Stony Brook University**, with expected graduation in December 2026. I have been admitted to the Ph.D. program in Computer Science at Case Western Reserve University for Spring 2027, where I will work with **[Prof. Gourav Datta](https://godatta.github.io/)**. My research lies at the intersection of **trustworthy multimodal learning**, **vision-language models**, **retrieval-augmented generation**, and **human-AI collaboration**.
-
-My research asks how multimodal systems can remain reliable in specialized domains where expert knowledge is scarce, visual evidence is subtle, and unsupported answers are costly. Using traditional Chinese painting as a technically demanding testbed, I have worked on domain-specialized vision-language systems, inspectable visual retrieval, sparse-knowledge learning, low-resource OCR, and retrieval-grounded agentic workflows.
-
-<blockquote class="phd-plan"><cite>Admitted to the Computer Science Ph.D. program at Case Western Reserve University (Spring 2027).</cite></blockquote>
+I have been admitted to the Computer Science Ph.D. program at **Case Western Reserve University (Spring 2027)**, where I will work with **[Prof. Gourav Datta](https://godatta.github.io/)**. My research focuses on trustworthy multimodal learning, vision-language models, and retrieval-augmented reasoning.
 
 ## Research interests
 
