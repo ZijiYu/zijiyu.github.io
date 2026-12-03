@@ -7,11 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-I am pursuing a **B.S. in Information Systems with a double major in Economics at Stony Brook University**, with expected graduation in December 2026. I am a prospective PhD applicant for 2027, working at the intersection of **trustworthy multimodal learning**, **vision-language models**, **retrieval-augmented generation**, and **human-AI collaboration**.
+I am pursuing a **B.S. in Information Systems with a double major in Economics at Stony Brook University**, with expected graduation in December 2026. I have been admitted to the Ph.D. program in Computer Science at Case Western Reserve University for Spring 2027. My research lies at the intersection of **trustworthy multimodal learning**, **vision-language models**, **retrieval-augmented generation**, and **human-AI collaboration**.
 
 My research asks how multimodal systems can remain reliable in specialized domains where expert knowledge is scarce, visual evidence is subtle, and unsupported answers are costly. Using traditional Chinese painting as a technically demanding testbed, I have worked on domain-specialized vision-language systems, inspectable visual retrieval, sparse-knowledge learning, low-resource OCR, and retrieval-grounded agentic workflows.
 
-<blockquote class="phd-plan"><cite>Plan to apply for a 2027 PhD program!</cite></blockquote>
+<blockquote class="phd-plan"><cite>Admitted to the Computer Science Ph.D. program at Case Western Reserve University (Spring 2027).</cite></blockquote>
 
 ## Research interests
 
